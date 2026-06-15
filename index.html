@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GalacticTech - Advanced Military Vehicle Database. Explore detailed specs, history, and technical analysis of Star Wars military equipment including the AAT-1.">
+    <meta name="keywords" content="Star Wars, Military Vehicles, AAT-1, Technology Database, Armored Assault Tank">
+    <meta name="author" content="GalacticTech">
+    <meta property="og:title" content="GalacticTech - Military Vehicles Database">
+    <meta property="og:description" content="Comprehensive database for Star Wars military vehicles and equipment specifications.">
+    <meta property="og:type" content="website">
+    <title>GalacticTech - Star Wars Military Vehicles Database</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='75'>🚀</text></svg>">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🚀 GalacticTech</h1>
+                <span class="tagline">Military Vehicle Database</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#featured" class="nav-link">AAT-1</a></li>
+                <li><a href="#vehicles" class="nav-link">Vehicles</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Welcome to GalacticTech</h1>
+                <p>Your Premier Database for Star Wars Military Vehicles</p>
+                <p class="subtitle">Comprehensive technical specifications, historical analysis, and combat capabilities of advanced military equipment</p>
+                <div class="hero-buttons">
+                    <button class="cta-button primary" onclick="document.getElementById('featured').scrollIntoView({behavior: 'smooth'})">Explore AAT-1</button>
+                    <button class="cta-button secondary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Get in Touch</button>
+                </div>
+            </div>
+        </div>
+        <div class="hero-animation"></div>
+    </section>
+
+    <!-- Featured Vehicle: AAT-1 Section -->
+    <section id="featured" class="featured-vehicle">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Vehicle</h2>
+                <p class="section-subtitle">Armored Assault Tank Mark I</p>
+            </div>
+            
+            <div class="vehicle-showcase">
+                <div class="showcase-image">
+                    <div class="image-placeholder">
+                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Simplified AAT-1 Tank illustration -->
+                            <rect x="50" y="150" width="300" height="80" fill="#e94560" rx="10"/>
+                            <circle cx="100" cy="150" r="30" fill="#0f3460"/>
+                            <circle cx="200" cy="150" r="30" fill="#0f3460"/>
+                            <circle cx="300" cy="150" r="30" fill="#0f3460"/>
+                            <rect x="140" y="80" width="120" height="80" fill="#e94560" rx="5"/>
+                            <rect x="160" y="60" width="80" height="30" fill="#16213e" rx="3"/>
+                            <polygon points="150,90 250,90 240,130 160,130" fill="#0f3460" opacity="0.7"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="showcase-content">
+                    <h3>Armored Assault Tank Mark I (AAT-1)</h3>
+                    
+                    <div class="info-section">
+                        <h4>🏢 Quick Facts</h4>
+                        <div class="quick-facts">
+                            <div class="fact-item">
+                                <span class="fact-label">Designation</span>
+                                <span class="fact-value">AAT-1</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-label">Type</span>
+                                <span class="fact-value">Infantry Support Vehicle</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-label">Manufacturer</span>
+                                <span class="fact-value">Trade Federation</span>
+                            </div>
+                            <div class="fact-item">
+                                <span class="fact-label">Crew</span>
+                                <span class="fact-value">4 Personnel</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h4>📋 Technical Specifications</h4>
+                        <div class="specs-grid">
+                            <div class="spec-item">
+                                <span class="spec-label">Length</span>
+                                <span class="spec-value">9.75 m</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Width</span>
+                                <span class="spec-value">8.6 m</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Height</span>
+                                <span class="spec-value">6.1 m</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Speed</span>
+                                <span class="spec-value">100 km/h</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Armor</span>
+                                <span class="spec-value">Durasteel</span>
+                            </div>
+                            <div class="spec-item">
+                                <span class="spec-label">Propulsion</span>
+                                <span class="spec-value">Repulsorlift</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-section">
+                        <h4>⚔️ Armament</h4>
+                        <ul class="armament-list">
+                            <li>Main Turret: Heavy Laser Cannon</li>
+                            <li>Side Turrets: Dual Laser Cannons</li>
+                            <li>Ammunition: Plasma charges (adjustable yield)</li>
+                            <li>Fire Control: Advanced targeting computer</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="vehicle-details-grid">
+                <div class="detail-card">
+                    <h4>🛡️ Defense Systems</h4>
+                    <p>Heavy frontal armor provides protection against anti-tank weaponry. Reinforced side plates and rear deflectors. Active countermeasure systems.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>🔧 Engineering</h4>
+                    <p>Repulsorlift technology enables hover capabilities. Advanced suspension system allows terrain traversal. Modular weapon system for customization.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>⚡ Combat Effectiveness</h4>
+                    <p>360-degree turret targeting system. Integrated sensor array for enhanced detection. Rapid fire capability. Superior firepower against infantry and light armor.</p>
+                </div>
+                <div class="detail-card">
+                    <h4>📜 Historical Service</h4>
+                    <p>Deployed during the Invasion of Naboo. Primary vehicle of Trade Federation droid armies. Proven combat effectiveness in multiple planetary conflicts.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Vehicles Section -->
+    <section id="vehicles" class="vehicles-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Related Military Vehicles</h2>
+                <p class="section-subtitle">Explore other advanced combat platforms</p>
+            </div>
+            
+            <div class="vehicles-grid">
+                <div class="vehicle-card">
+                    <div class="card-header">
+                        <h3>AT-AT Walker</h3>
+                        <span class="era-badge">Imperial Era</span>
+                    </div>
+                    <div class="card-content">
+                        <p><strong>Type:</strong> Heavy Assault Walker</p>
+                        <p><strong>Manufacturer:</strong> Kuat Drive Yards</p>
+                        <p><strong>Crew:</strong> 5 personnel</p>
+                        <p class="description">The Empire's legendary four-legged walker. Symbol of imperial might with devastating firepower and impressive armor protection. Dominates battlefields through psychological impact and raw power.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Heavy Armor</span>
+                            <span class="feature-tag">Dual Cannons</span>
+                            <span class="feature-tag">Fearsome</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="vehicle-card">
+                    <div class="card-header">
+                        <h3>AT-ST Scout Walker</h3>
+                        <span class="era-badge">Imperial Era</span>
+                    </div>
+                    <div class="card-content">
+                        <p><strong>Type:</strong> Light Reconnaissance Walker</p>
+                        <p><strong>Manufacturer:</strong> Kuat Drive Yards</p>
+                        <p><strong>Crew:</strong> 2 personnel</p>
+                        <p class="description">Agile two-legged reconnaissance and support platform. Designed for rapid deployment and swift tactical response. Perfect for patrolling and engaging light enemy forces.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Agile</span>
+                            <span class="feature-tag">Fast</span>
+                            <span class="feature-tag">Versatile</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="vehicle-card">
+                    <div class="card-header">
+                        <h3>Vulture Droid</h3>
+                        <span class="era-badge">Clone Wars Era</span>
+                    </div>
+                    <div class="card-content">
+                        <p><strong>Type:</strong> Autonomous Combat Aircraft</p>
+                        <p><strong>Manufacturer:</strong> Techno Union</p>
+                        <p><strong>Crew:</strong> Droid Control (Automated)</p>
+                        <p class="description">Automated fighter/bomber hybrid deployed by the Separatists. Transforms from fighter configuration to ground assault mode. Highly maneuverable with diverse weapon systems.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Autonomous</span>
+                            <span class="feature-tag">Transformable</span>
+                            <span class="feature-tag">Swarm Capable</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="vehicle-card">
+                    <div class="card-header">
+                        <h3>Trade Federation Tank</h3>
+                        <span class="era-badge">Pre-Clone Wars</span>
+                    </div>
+                    <div class="card-content">
+                        <p><strong>Type:</strong> Battle Tank</p>
+                        <p><strong>Manufacturer:</strong> Trade Federation</p>
+                        <p><strong>Crew:</strong> 3 personnel</p>
+                        <p class="description">Predecessor to the AAT-1 design. Compact hover tank with balanced firepower and armor. Used in early Trade Federation military campaigns before the AAT-1 became standard.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Balanced</span>
+                            <span class="feature-tag">Compact</span>
+                            <span class="feature-tag">Hover</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="vehicle-card">
+                    <div class="card-header">
+                        <h3>AAT-2 Advanced Tank</h3>
+                        <span class="era-badge">Advanced Model</span>
+                    </div>
+                    <div class="card-content">
+                        <p><strong>Type:</strong> Enhanced Infantry Support</p>
+                        <p><strong>Manufacturer:</strong> Trade Federation Engineering</p>
+                        <p><strong>Crew:</strong> 4 personnel</p>
+                        <p class="description">Improved successor to the AAT-1 with enhanced armor and upgraded weaponry. Incorporates lessons learned from AAT-1 combat deployment. Better targeting systems and increased firepower.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">Upgraded</span>
+                            <span class="feature-tag">Enhanced Armor</span>
+                            <span class="feature-tag">Advanced Systems</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="vehicle-card">
+                    <div class="card-header">
+                        <h3>Homing Spider Droid</h3>
+                        <span class="era-badge">Clone Wars Era</span>
+                    </div>
+                    <div class="card-content">
+                        <p><strong>Type:</strong> Mobile Combat Platform</p>
+                        <p><strong>Manufacturer:</strong> Techno Union</p>
+                        <p><strong>Crew:</strong> Droid Control (Automated)</p>
+                        <p class="description">Six-legged autonomous droid designed for varied terrain. Equipped with targeting computer and plasma weapon. Capable of independent tactical decisions in combat scenarios.</p>
+                        <div class="card-features">
+                            <span class="feature-tag">All-Terrain</span>
+                            <span class="feature-tag">Autonomous</span>
+                            <span class="feature-tag">Mobile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About GalacticTech</h2>
+                <p class="section-subtitle">Leading military vehicle research and documentation</p>
+            </div>
+            
+            <div class="about-grid">
+                <div class="about-content">
+                    <h3>Our Mission</h3>
+                    <p>GalacticTech is a comprehensive database and research facility dedicated to cataloging, analyzing, and presenting detailed information about military vehicles and equipment from across the Star Wars universe. We provide accurate technical data, historical context, and comparative analysis for enthusiasts, researchers, and educators.</p>
+                    
+                    <h3>What We Do</h3>
+                    <ul class="mission-list">
+                        <li>📊 Compile detailed technical specifications and performance metrics</li>
+                        <li>📚 Document historical deployment and combat records</li>
+                        <li>🔍 Provide comparative analysis between vehicle platforms</li>
+                        <li>🎯 Analyze tactical effectiveness and combat capabilities</li>
+                        <li>🌐 Maintain up-to-date database of military equipment</li>
+                    </ul>
+                </div>
+                
+                <div class="about-features">
+                    <div class="feature-box">
+                        <div class="feature-icon">📊</div>
+                        <h4>Comprehensive Data</h4>
+                        <p>Detailed specifications, performance metrics, and technical analysis for all documented military vehicles.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">🏛️</div>
+                        <h4>Historical Records</h4>
+                        <p>Complete service histories, deployment records, and combat documentation from multiple eras.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">🔬</div>
+                        <h4>Expert Analysis</h4>
+                        <p>Professional comparison tools, performance evaluations, and tactical assessments of vehicle platforms.</p>
+                    </div>
+                    <div class="feature-box">
+                        <div class="feature-icon">🌍</div>
+                        <h4>Global Access</h4>
+                        <p>Free, accessible database available to researchers, enthusiasts, and educational institutions worldwide.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">Vehicles Documented</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Manufacturers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Technical Specifications</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Military Eras</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get in Touch</h2>
+                <p class="section-subtitle">Have questions or want to contribute to our database?</p>
+            </div>
+            
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>contact@galactictech.io</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">💬</div>
+                        <div class="info-content">
+                            <h4>Social Media</h4>
+                            <p>Follow us on Twitter, Discord & GitHub</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">🌐</div>
+                        <div class="info-content">
+                            <h4>Website</h4>
+                            <p>www.galactictech.io</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject">
+                    <textarea placeholder="Your Message" rows="6" required></textarea>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>GalacticTech</h4>
+                    <p>Your premier database for military vehicle research and analysis.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#featured">AAT-1</a></li>
+                        <li><a href="#vehicles">Vehicles</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Research Papers</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">Discord</a>
+                        <a href="#" class="social-link">GitHub</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GalacticTech Database. All rights reserved.</p>
+                <p>Star Wars © Lucasfilm Ltd. This is a fan-created educational resource.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
